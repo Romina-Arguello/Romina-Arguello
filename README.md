@@ -3,7 +3,7 @@
 **Développeuse web full stack · PHP, Symfony, JavaScript** — formée à l'ENI École Informatique.
 Je conçois et développe des sites et applications web, en associant sens du design, qualité technique et expérience utilisateur.
 
-🎯 **Je recherche une alternance** pour préparer le titre *Conceptrice Développeuse d'Applications* (Bac+3).
+🎯 **Je recherche une alternance en contrat de professionnalisation** pour préparer le titre *Conceptrice Développeuse d'Applications* (Bac+3).
 
 📍 Aix-les-Bains et alentours (Chambéry, Annecy) · disponible aussi pour des missions freelance.
 
